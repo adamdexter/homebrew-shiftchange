@@ -7,7 +7,7 @@ cask "shiftchange" do
   desc "Menu bar app that auto-disables Night Shift for color-sensitive apps"
   homepage "https://github.com/adamdexter/shiftchange"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "ShiftChange.app"
 
